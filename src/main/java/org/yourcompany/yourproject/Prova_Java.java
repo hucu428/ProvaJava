@@ -14,6 +14,6 @@ public class Prova_Java {
         System.out.println("Hello World!");
         System.out.println("I am placing blocks and shits cause' I'm in fucking minecraft!!!!");
         int edat=30;
-        System.out.println(edat+" añitos tiene la criatura");
+        System.out.println(edat+" añitos tiene la criatura uwu");
     }
 }
